@@ -7,8 +7,8 @@
 <p align="center">
   <img src="assets/demo_hello.gif" width="320" alt="EMG Morse demo">
   &nbsp;&nbsp;
-  <img src="assets/oled_hello.jpg" width="360" alt="OLED shows HELLO"><br>
-  <sub>왼쪽: 전완에 전극을 붙이고 주먹을 쥐어 입력하는 장면 (3배속). 오른쪽: 근전도만으로 입력한 결과 "HELLO".</sub>
+  <img src="assets/demo_photo.jpg" width="440" alt="OLED shows HELLO WORLD"><br>
+  <sub>왼쪽: 전완에 전극을 붙이고 주먹을 쥐어 입력하는 장면 (3배속). 오른쪽: 근전도만으로 입력한 "HELLO WORLD" (띄어쓰기는 길게 쥐어서 입력).</sub>
 </p>
 
 ---
@@ -87,7 +87,7 @@
 
 ## Results
 
-- 전완 굴근의 근전도만으로 **"HELLO"를 입력**하는 데 성공했습니다 (위 시연 영상).
+- 전완 굴근의 근전도만으로 띄어쓰기를 포함한 **"HELLO WORLD"를 입력**하는 데 성공했습니다 (위 시연 사진·영상).
 - OLED 윗줄에 실시간 포락선 전압과 입력 중인 부호(예: `3.2V >>-`)가 표시되어, 사용자가 자기 힘 조절을 보면서 입력할 수 있습니다.
 
 ### 어려웠던 점: 단/장을 가르는 강도 임계값 정하기
