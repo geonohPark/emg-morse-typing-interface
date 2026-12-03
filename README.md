@@ -55,6 +55,21 @@
 
 주요 부품: AD620 (계측 증폭기), TL082 · uA741 (OP-amp), 1N4148 (정류 다이오드), Arduino Uno R3, SSD1306 OLED / 1602 I2C LCD
 
+### 실제 구현: 브레드보드 → 만능기판
+
+시뮬레이션으로 확인한 회로를 먼저 **브레드보드에 단계별로 구성**하고, 각 단의 출력을 오실로스코프로 확인했습니다. 동작을 확인한 뒤 같은 회로를 **만능기판에 납땜**해 크기를 줄이고 접촉 불량을 없앴습니다.
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/hardware_breadboard.jpg" width="400"></td>
+    <td align="center"><img src="assets/hardware_perfboard.jpg" width="400"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>① 브레드보드 시제품. 단계별로 오실로스코프 프로브를 대어 파형을 확인</sub></td>
+    <td align="center"><sub>② 만능기판 납땜 완성본. 계측 증폭기·필터·증폭단 IC와 아래쪽 브리지 정류부</sub></td>
+  </tr>
+</table>
+
 ## Firmware
 
 펌웨어는 단계별로 나뉘어 있습니다. 1단계로 신호 레벨을 확인해 임계값을 정한 뒤, 원하는 출력 장치에 맞는 디코더를 올립니다.
